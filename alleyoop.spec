@@ -1,7 +1,7 @@
 Summary:	Graphical frontend to Valgrind memory checker
 Name:		alleyoop
 Version:	0.9.8
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		Development/Other
 URL:		https://alleyoop.sourceforge.net/
